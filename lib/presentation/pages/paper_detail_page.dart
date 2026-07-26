@@ -110,7 +110,7 @@ class PaperDetailPage extends StatelessWidget {
                       MetaChip(
                         icon: Icons.local_fire_department,
                         label: '${paper.upvotes} upvotes',
-                        color: AppTheme.accent,
+                        color: Theme.of(context).colorScheme.primary,
                       ),
                       MetaChip(
                         icon: Icons.forum_outlined,

@@ -82,7 +82,7 @@ class PaperCard extends StatelessWidget {
                       MetaChip(
                         icon: Icons.local_fire_department,
                         label: compactCount(paper.upvotes),
-                        color: AppTheme.accent,
+                        color: Theme.of(context).colorScheme.primary,
                       ),
                       const SizedBox(width: 16),
                       MetaChip(
